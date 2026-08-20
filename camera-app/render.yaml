@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: camera-intelligence-api
+    env: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    envVars:
+      - key: SERPAPI_KEY
+        sync: false   # set this in the Render dashboard if you want it, or leave blank
